@@ -60,7 +60,7 @@ services:
 
   kafka-2:
     logging: *default-logging
-    image: apache/kafka:4.3.1
+    image: apache/kafka:4.4.0
     ports:
       - "127.0.0.1:9094:9092"
     environment:
@@ -73,7 +73,7 @@ services:
 
   kafka-3:
     logging: *default-logging
-    image: apache/kafka:4.3.1
+    image: apache/kafka:4.4.0
     ports:
       - "127.0.0.1:9096:9092"
     environment:
